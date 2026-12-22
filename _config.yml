@@ -1,0 +1,6 @@
+title: "Linguistics and Evolution: Reading languages like genomes"
+description: "LACIS 982, a one-credit journal club on language evolution."
+theme: jekyll-theme-primer
+exclude:
+  - README.md
+  - LICENSE
