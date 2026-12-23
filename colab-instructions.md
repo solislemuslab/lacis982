@@ -6,7 +6,7 @@ title: "How to use Google Colab"
 
 The computer tutorial on April 22 and April 29 runs in Google Colab, a free website that runs Python in your browser. You don't need to install anything or know Python. Use a laptop rather than a phone, with a recent version of Chrome, Firefox or Safari.
 
-[Open the exercise notebook](https://colab.research.google.com/github/solislemuslab/lacis982/blob/main/computer-tutorial.ipynb)
+[Open the exercise notebook](https://colab.research.google.com/github/solislemuslab/lacis982/blob/main/notebooks/computer-tutorial.ipynb)
 
 ## April 22: starting Part 1
 
