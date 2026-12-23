@@ -20,8 +20,8 @@ We meet on Thursdays 3:30-4:20pm.
 | --- | --- | --- | --- |
 | January 21 | [Using the phylogenetic method to study language evolution](https://blogs.ntu.edu.sg/hg3040-2014-4/?page_id=86) (student course blog, chapter 4) | Jacobs | |
 | January 28 | Nichols & Warnow (2008), [Tutorial on computational linguistic phylogeny](https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1749-818X.2008.00082.x), part 1 | Solis-Lemus | |
-| February 4 | Nichols & Warnow (2008), [Tutorial on computational linguistic phylogeny](https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1749-818X.2008.00082.x), part 2 | Solis-Lemus | |
-| February 11 | Nichols & Warnow (2008), [Tutorial on computational linguistic phylogeny](https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1749-818X.2008.00082.x), part 3. Optional reading: Warnow (1997), [Mathematical approaches to comparative linguistics](https://www.pnas.org/doi/10.1073/pnas.94.13.6585) | Solis-Lemus | |
+| February 4 | Nichols & Warnow (2008), [Tutorial on computational linguistic phylogeny](https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1749-818X.2008.00082.x), part 2. Optional reading: Warnow (1997), [Mathematical approaches to comparative linguistics](https://www.pnas.org/doi/10.1073/pnas.94.13.6585) | Solis-Lemus | |
+| February 11 | Nichols & Warnow (2008), [Tutorial on computational linguistic phylogeny](https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1749-818X.2008.00082.x), part 3 | Solis-Lemus | |
 | February 18 | Bouckaert et al. (2012), [Mapping the origins and expansion of the Indo-European language family](https://www.science.org/doi/10.1126/science.1219669) | Jacobs | |
 | February 25 | Chang et al. (2015), [Ancestry-constrained phylogenetic analysis supports the Indo-European steppe hypothesis](https://www.cambridge.org/core/journals/language/article/abs/ancestryconstrained-phylogenetic-analysis-supports-the-indoeuropean-steppe-hypothesis/1023BBCC8046DCC78AB380F2E0D5C637) | Jacobs | |
 | March 4 | Olalde et al. (2019), [The genomic history of the Iberian Peninsula over the past 8000 years](https://pmc.ncbi.nlm.nih.gov/articles/PMC6436108/) | Jacobs | |
