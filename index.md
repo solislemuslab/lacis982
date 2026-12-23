@@ -25,7 +25,7 @@ We meet on Thursdays 3:30-4:20pm.
 | February 18 | Bouckaert et al. (2012), [Mapping the origins and expansion of the Indo-European language family](https://www.science.org/doi/10.1126/science.1219669) | Jacobs | | |
 | February 25 | Chang et al. (2015), [Ancestry-constrained phylogenetic analysis supports the Indo-European steppe hypothesis](https://www.cambridge.org/core/journals/language/article/abs/ancestryconstrained-phylogenetic-analysis-supports-the-indoeuropean-steppe-hypothesis/1023BBCC8046DCC78AB380F2E0D5C637) | Jacobs | | |
 | March 4 | Olalde et al. (2019), [The genomic history of the Iberian Peninsula over the past 8000 years](https://pmc.ncbi.nlm.nih.gov/articles/PMC6436108/) | Jacobs | | |
-| March 11 | Nakhleh, Ringe & Warnow (2005), [Perfect phylogenetic networks](https://www.cs.rice.edu/~nakhleh/Papers/81.2nakhleh.pdf), part 1 | Solis-Lemus | | |
+| March 11 | Nakhleh, Ringe & Warnow (2005), [Perfect phylogenetic networks](https://www.cs.rice.edu/~nakhleh/Papers/81.2nakhleh.pdf), part 1 | Solis-Lemus | [Slides](slides/nakhleh-slides.pdf) | |
 | March 18 | Nakhleh, Ringe & Warnow (2005), [Perfect phylogenetic networks](https://www.cs.rice.edu/~nakhleh/Papers/81.2nakhleh.pdf), part 2 | Solis-Lemus | | [Exercise](https://colab.research.google.com/github/solislemuslab/lacis982/blob/main/notebooks/nakhleh-exercise.ipynb). New to Google Colab? [Start with these steps](colab-instructions.md) |
 | March 25 | *Spring break, no class* | | | |
 | April 1 | Warnow, Evans & Nakhleh (2023), [Progress on constructing phylogenetic networks for languages](https://arxiv.org/abs/2306.06298) | Solis-Lemus | | |
