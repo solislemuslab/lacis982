@@ -10,7 +10,7 @@ Languages evolve in similar ways to genomes. Words are inherited, change over ti
 
 Each week we will read and discuss one paper on language evolution. Topics may include reconstructing language family trees, dating language divergence, and tracing the spread of languages alongside human populations. The course is open to students from linguistics, biology, statistics, and related fields, and no prior background in either linguistics or phylogenetics is expected.
 
-Instructors: Claudia Solis-Lemus and Jonathan Jacobs
+**Instructors:** Claudia Solis-Lemus and Jonathan Jacobs
 
 ## Schedule
 
