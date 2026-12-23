@@ -4,19 +4,19 @@ title: "How to use Google Colab"
 
 # How to use Google Colab
 
-We use Google Colab on March 18 and April 22. It is a free website that runs Python in your browser. You don't need to install anything or know Python. Use a laptop rather than a phone, with a recent version of Chrome, Firefox or Safari.
+We use Google Colab on March 18 and April 15. It is a free website that runs Python in your browser. You don't need to install anything or know Python. Use a laptop rather than a phone, with a recent version of Chrome, Firefox or Safari.
 
 - **March 18:** [build the Indo-European tree and network](https://colab.research.google.com/github/solislemuslab/lacis982/blob/main/notebooks/nakhleh-exercise.ipynb)
-- **April 22:** [open the computer tutorial](https://colab.research.google.com/github/solislemuslab/lacis982/blob/main/notebooks/computer-tutorial.ipynb)
+- **April 15:** [open the computer tutorial](https://colab.research.google.com/github/solislemuslab/lacis982/blob/main/notebooks/computer-tutorial.ipynb)
 
 ## Starting a notebook
 
 1. **Open the notebook** with the link above. It is a page with text and grey boxes of code. You can ignore the "Open in Colab" button at the top of the page, because you are already in Colab.
 2. **Sign in.** If you see a "Sign in" button at the top right, click it and use your Google account. If your school account is not allowed to use Colab, use a personal Google account.
 3. **Save your own copy.** Open the **File** menu and choose **Save a copy in Drive**. The copy opens in a new tab. Work in the copy and close the original tab, because changes to the original are not saved.
-4. **Run the Setup.** Under the heading "Setup" there is one box of code on March 18, and two boxes on April 22. Click the first box, then press **Shift + Enter** or click the play button (▶) at its left edge. The first run can take a minute, because Colab has to start a computer for you.
+4. **Run the Setup.** Under the heading "Setup" there is one box of code on March 18, and two boxes on April 15. Click the first box, then press **Shift + Enter** or click the play button (▶) at its left edge. The first run can take a minute, because Colab has to start a computer for you.
 5. **If you see a warning** that the notebook was not authored by Google, click **Run anyway**. Colab shows this for notebooks that other people wrote. This one comes from our class.
-6. **Wait until you see "Setup is done."** On April 22, it appears after you run the second box.
+6. **Wait until you see "Setup is done."** On April 15, it appears after you run the second box.
 7. **Keep going down the page.** Read the text and run each box in order. Wait for one box to finish before you run the next.
 
 For the exercises, click inside a box, change the text, and run the box again. Click "Answer" to check yourself.
@@ -33,6 +33,6 @@ Colab saves your copy in Google Drive as you work. To be sure, choose **Save** i
 
 - **You see `NameError`:** a box above was skipped. Run the Setup again, then the boxes of the part you are in, from its start.
 - **Colab says that it disconnected:** this happens when you leave the page idle. Reconnect, then run the Setup and the boxes of the part you are in again.
-- **Colab asks you to restart the session during the April 22 Setup:** agree, then run the second box.
+- **Colab asks you to restart the session during the April 15 Setup:** agree, then run the second box.
 - **A box never finishes, or nothing makes sense any more:** open the **Runtime** menu, choose **Restart session**, and run the boxes again from Setup.
 - **You changed some code and can't undo it:** open the notebook again with its link at the top of this page and make a new copy.
