@@ -16,7 +16,7 @@ Instructors: Claudia Solis-Lemus and Jonathan Jacobs
 
 We meet on Thursdays 3:30-4:20pm.
 
-| Date | Reading | Lead | Slides |
+| Date | Reading | Lead | Notes |
 | --- | --- | --- | --- |
 | January 21 | [Using the phylogenetic method to study language evolution](https://blogs.ntu.edu.sg/hg3040-2014-4/?page_id=86) (student course blog, chapter 4) | Jacobs | |
 | January 28 | Nichols & Warnow (2008), [Tutorial on computational linguistic phylogeny](https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1749-818X.2008.00082.x), part 1 | Solis-Lemus | |
