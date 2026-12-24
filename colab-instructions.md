@@ -4,9 +4,9 @@ title: "How to use Google Colab"
 
 # How to use Google Colab
 
-We use Google Colab on March 18 and April 15. It is a free website that runs code in your browser: R on March 18 and Python on April 15. You don't need to install anything or know either language. Use a laptop rather than a phone, with a recent version of Chrome, Firefox or Safari.
+We use Google Colab on April 1 and April 15. It is a free website that runs code in your browser: R on April 1 and Python on April 15. You don't need to install anything or know either language. Use a laptop rather than a phone, with a recent version of Chrome, Firefox or Safari.
 
-- **March 18:** [build the Indo-European tree and network](https://colab.research.google.com/github/solislemuslab/lacis982/blob/main/notebooks/nakhleh-exercise.ipynb)
+- **April 1:** [build the Indo-European tree and network](https://colab.research.google.com/github/solislemuslab/lacis982/blob/main/notebooks/nakhleh-exercise.ipynb)
 - **April 15:** [open the computer tutorial](https://colab.research.google.com/github/solislemuslab/lacis982/blob/main/notebooks/computer-tutorial.ipynb)
 
 ## Starting a notebook
@@ -14,7 +14,7 @@ We use Google Colab on March 18 and April 15. It is a free website that runs cod
 1. **Open the notebook** with the link above. It is a page with text and grey boxes of code. You can ignore the "Open in Colab" button at the top of the page, because you are already in Colab.
 2. **Sign in.** If you see a "Sign in" button at the top right, click it and use your Google account. If your school account is not allowed to use Colab, use a personal Google account.
 3. **Save your own copy.** Open the **File** menu and choose **Save a copy in Drive**. The copy opens in a new tab. Work in the copy and close the original tab, because changes to the original are not saved.
-4. **Run the Setup.** Under the heading "Setup" there is one box of code on March 18, and two boxes on April 15. Click the first box, then press **Shift + Enter** or click the play button (▶) at its left edge. The first run can take a minute, because Colab has to start a computer for you. On March 18 it takes a few minutes, because it also installs phangorn, the program that builds the trees.
+4. **Run the Setup.** Under the heading "Setup" there is one box of code on April 1, and two boxes on April 15. Click the first box, then press **Shift + Enter** or click the play button (▶) at its left edge. The first run can take a minute, because Colab has to start a computer for you. On April 1 it takes a few minutes, because it also installs phangorn, the program that builds the trees.
 5. **If you see a warning** that the notebook was not authored by Google, click **Run anyway**. Colab shows this for notebooks that other people wrote. This one comes from our class.
 6. **Wait until you see "Setup is done."** On April 15, it appears after you run the second box.
 7. **Keep going down the page.** Read the text and run each box in order. Wait for one box to finish before you run the next.
